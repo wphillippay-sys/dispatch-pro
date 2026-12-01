@@ -1,0 +1,8 @@
+{
+  "name": "dispatch-pro",
+  "description": "A Claude Code mod that hands simple prompts to Haiku.",
+  "owner": { "name": "wphillippay-sys" },
+  "plugins": [
+    { "name": "dispatch-pro", "source": "./", "description": "Simple prompts are answered by a fresh Haiku worker; everything else by your selected model." }
+  ]
+}

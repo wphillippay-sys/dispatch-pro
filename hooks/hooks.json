@@ -1,0 +1,1 @@
+{ "description": "Hand simple prompts to a fresh Haiku worker", "modules": ["./register.ts"] }

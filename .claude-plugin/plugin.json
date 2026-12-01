@@ -1,0 +1,12 @@
+{
+  "name": "dispatch-pro",
+  "version": "0.1.0",
+  "description": "A mod that answers simple prompts with a fresh Haiku worker, so your main model never rereads the chat for them.",
+  "author": { "name": "wphillippay-sys" },
+  "license": "MIT",
+  "keywords": ["cost", "haiku", "routing", "mod"],
+  "homepage": "https://github.com/wphillippay-sys/dispatch-pro",
+  "repository": "https://github.com/wphillippay-sys/dispatch-pro",
+  "icon": ".claude-plugin/icon.png",
+  "network": { "hosts": [] }
+}
