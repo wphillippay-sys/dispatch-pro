@@ -1,6 +1,6 @@
 {
   "name": "dispatch-pro",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A mod that answers simple prompts with a fresh Haiku worker, so your main model never rereads the chat for them.",
   "author": { "name": "wphillippay-sys" },
   "license": "MIT",
